@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-02T04:36:26-06:00",
-  "local_date": "2026-12-02",
-  "weekday": "Wednesday",
+  "checked_at": "2026-12-03T08:54:28-06:00",
+  "local_date": "2026-12-03",
+  "weekday": "Thursday",
   "status": "normal",
   "hours": "5:00 AM \u2013 9:00 PM",
   "reason": "Normal operating hours",
   "source_url": "https://www.shakopeemn.gov/recreation/community_center/index.php",
-  "source_fingerprint": "0d112dd1ff225efa"
+  "source_fingerprint": "f08ed437406160dd"
 }
